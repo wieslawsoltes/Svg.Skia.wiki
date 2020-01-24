@@ -3,16 +3,16 @@ Supported SVG [elements](https://www.w3.org/TR/SVG11/eltindex.html).
 * [ ] altGlyph
 * [ ] altGlyphDef
 * [ ] altGlyphItem
-* [ ] animate
-* [ ] animateColor
-* [ ] animateMotion
-* [ ] animateTransform
+* [ ] animate **(not planned)**
+* [ ] animateColor **(not planned)**
+* [ ] animateMotion **(not planned)**
+* [ ] animateTransform **(not planned)**
 * [x] circle
 * [x] clipPath
 * [ ] color-profile
-* [ ] cursor
+* [ ] cursor **(not planned)**
 * [x] defs
-* [ ] desc
+* [ ] desc **(not used)**
 * [x] ellipse
 * [x] feBlend
 * [x] feColorMatrix
@@ -45,7 +45,7 @@ Supported SVG [elements](https://www.w3.org/TR/SVG11/eltindex.html).
 * [ ] font-face-name
 * [ ] font-face-src
 * [ ] font-face-uri
-* [ ] foreignObject
+* [ ] foreignObject **(not planned)**
 * [x] g
 * [ ] glyph
 * [ ] glyphRef
@@ -55,17 +55,17 @@ Supported SVG [elements](https://www.w3.org/TR/SVG11/eltindex.html).
 * [x] linearGradient
 * [x] marker
 * [x] mask
-* [ ] metadata
+* [ ] metadata **(not used)**
 * [ ] missing-glyph
-* [ ] mpath
+* [ ] mpath **(not planned)**
 * [x] path
 * [x] pattern
 * [x] polygon
 * [x] polyline
 * [x] radialGradient
 * [x] rect
-* [ ] script
-* [ ] set
+* [ ] script **(not planned)**
+* [ ] set **(not planned)**
 * [x] stop
 * [x] style
 * [x] svg
@@ -73,7 +73,7 @@ Supported SVG [elements](https://www.w3.org/TR/SVG11/eltindex.html).
 * [x] symbol
 * [ ] text
 * [ ] textPath
-* [ ] title
+* [ ] title **(not used)**
 * [ ] tref
 * [ ] tspan
 * [x] use
