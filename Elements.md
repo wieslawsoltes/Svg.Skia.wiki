@@ -1,5 +1,5 @@
 Supported SVG [elements](https://www.w3.org/TR/SVG11/eltindex.html).
-* [ ] a
+* [x] a
 * [ ] altGlyph
 * [ ] altGlyphDef
 * [ ] altGlyphItem
@@ -7,38 +7,38 @@ Supported SVG [elements](https://www.w3.org/TR/SVG11/eltindex.html).
 * [ ] animateColor
 * [ ] animateMotion
 * [ ] animateTransform
-* [ ] circle
-* [ ] clipPath
+* [x] circle
+* [x] clipPath
 * [ ] color-profile
 * [ ] cursor
-* [ ] defs
+* [x] defs
 * [ ] desc
-* [ ] ellipse
-* [ ] feBlend
-* [ ] feColorMatrix
-* [ ] feComponentTransfer
-* [ ] feComposite
-* [ ] feConvolveMatrix
-* [ ] feDiffuseLighting
-* [ ] feDisplacementMap
-* [ ] feDistantLight
-* [ ] feFlood
-* [ ] feFuncA
-* [ ] feFuncB
-* [ ] feFuncG
-* [ ] feFuncR
-* [ ] feGaussianBlur
-* [ ] feImage
-* [ ] feMerge
-* [ ] feMergeNode
-* [ ] feMorphology
-* [ ] feOffset
-* [ ] fePointLight
-* [ ] feSpecularLighting
-* [ ] feSpotLight
-* [ ] feTile
-* [ ] feTurbulence
-* [ ] filter
+* [x] ellipse
+* [x] feBlend
+* [x] feColorMatrix
+* [x] feComponentTransfer
+* [x] feComposite
+* [x] feConvolveMatrix
+* [x] feDiffuseLighting
+* [x] feDisplacementMap
+* [x] feDistantLight
+* [x] feFlood
+* [x] feFuncA
+* [x] feFuncB
+* [x] feFuncG
+* [x] feFuncR
+* [x] feGaussianBlur
+* [x] feImage
+* [x] feMerge
+* [x] feMergeNode
+* [x] feMorphology
+* [x] feOffset
+* [x] fePointLight
+* [x] feSpecularLighting
+* [x] feSpotLight
+* [x] feTile
+* [x] feTurbulence
+* [x] filter
 * [ ] font
 * [ ] font-face
 * [ ] font-face-format
@@ -46,36 +46,36 @@ Supported SVG [elements](https://www.w3.org/TR/SVG11/eltindex.html).
 * [ ] font-face-src
 * [ ] font-face-uri
 * [ ] foreignObject
-* [ ] g
+* [x] g
 * [ ] glyph
 * [ ] glyphRef
 * [ ] hkern
-* [ ] image
-* [ ] line
-* [ ] linearGradient
-* [ ] marker
-* [ ] mask
+* [x] image
+* [x] line
+* [x] linearGradient
+* [x] marker
+* [x] mask
 * [ ] metadata
 * [ ] missing-glyph
 * [ ] mpath
-* [ ] path
-* [ ] pattern
-* [ ] polygon
-* [ ] polyline
-* [ ] radialGradient
-* [ ] rect
+* [x] path
+* [x] pattern
+* [x] polygon
+* [x] polyline
+* [x] radialGradient
+* [x] rect
 * [ ] script
 * [ ] set
-* [ ] stop
-* [ ] style
-* [ ] svg
+* [x] stop
+* [x] style
+* [x] svg
 * [ ] switch
-* [ ] symbol
+* [x] symbol
 * [ ] text
 * [ ] textPath
 * [ ] title
 * [ ] tref
 * [ ] tspan
-* [ ] use
+* [x] use
 * [ ] view
 * [ ] vkern
