@@ -1,4 +1,4 @@
-Supported SVG [elements](https://www.w3.org/TR/SVG11/eltindex.html).
+Supported SVG [elements](https://www.w3.org/TR/SVG11/eltindex.html):
 * [x] a
 * [ ] altGlyph
 * [ ] altGlyphDef
