@@ -69,7 +69,7 @@ Supported SVG [elements](https://www.w3.org/TR/SVG11/eltindex.html):
 * [x] stop
 * [x] style
 * [x] svg
-* [ ] switch
+* [x] switch
 * [x] symbol
 * [ ] text
 * [ ] textPath
