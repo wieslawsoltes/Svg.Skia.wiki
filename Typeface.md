@@ -36,5 +36,4 @@ foreach (var typefaceProvider in SvgTextExtensions.s_typefaceProviders)
 
 ### Code
 
-https://github.com/wieslawsoltes/Svg.Skia/blob/master/src/Svg.Skia/SvgTextExtensions.cs
-https://github.com/wieslawsoltes/Svg.Skia/tree/master/src/Svg.Skia/Text
+https://github.com/wieslawsoltes/Svg.Skia/tree/master/src/Svg.Skia/TypefaceProviders
